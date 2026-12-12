@@ -365,7 +365,32 @@ function Work() {
           <p className="font-korean mt-5 text-sm leading-7 break-keep">{work.summary}</p>
         </Reveal>
       </div>
-      <ol className="mt-12 grid divide-y divide-line border-y border-line md:mt-16 md:grid-cols-3 md:divide-x md:divide-y-0">
+      <Reveal className="mt-12 md:mt-16">
+        <dl className="grid divide-y divide-line border-t border-line bg-accent/[0.045] lg:grid-cols-[2fr_1fr] lg:divide-x lg:divide-y-0">
+          <div className="px-5 py-6 md:px-8 md:py-8">
+            <dt className="font-korean text-sm font-medium">일일 재수집 일정 관리 시간</dt>
+            <dd className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <strong className="text-[clamp(2rem,3.5vw,3.5rem)] leading-tight font-semibold tracking-tight text-accent">
+                {work.dailyTime.reduction} <span className="text-base">단축</span>
+              </strong>
+              <span className="flex items-center gap-2 text-base whitespace-nowrap md:gap-3 md:text-xl">
+                <span className="sr-only">자동화 전</span>
+                {work.dailyTime.before}
+                <span aria-hidden="true" className="text-accent">→</span>
+                <span className="sr-only">자동화 후</span>
+                {work.dailyTime.after}
+              </span>
+            </dd>
+          </div>
+          <div className="px-5 py-6 md:px-8 md:py-8">
+            <dt className="font-korean text-sm font-medium">직접 담당한 장애 및 요청사항</dt>
+            <dd className="mt-3 text-[clamp(2rem,3.5vw,3.5rem)] leading-tight font-semibold tracking-tight text-accent">
+              {work.completedRequests} <span className="text-base">처리 완료</span>
+            </dd>
+          </div>
+        </dl>
+      </Reveal>
+      <ol className="grid divide-y divide-line border-y border-line md:grid-cols-3 md:divide-x md:divide-y-0">
         {work.cases.map((item, index) => (
           <li key={item.title} className="py-7 md:px-6 md:py-9 md:first:pl-0 md:last:pr-0 lg:px-9">
             <Reveal delay={index * 60}>

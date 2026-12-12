@@ -67,6 +67,8 @@ export const portfolio = {
   work: {
     title: "ServiceNow ITOM 인벤토리 자동화",
     role: "이콜트리 · ServiceNow팀 · 프로젝트 참여(쉐도잉)",
+    dailyTime: { before: "120~130분", after: "20분 이내", reduction: "약 84%" },
+    completedRequests: "95건",
     summary:
       "매일 장비 정보를 다시 수집하기 위해 엑셀로 대상을 분류하고 일정을 등록했습니다. 분류 기준과 예외 조건을 정의한 뒤 생성형 AI를 활용해 JavaScript로 이 작업을 자동화했습니다. 예상 결과와 실제 변경 내역을 대조하고, 후속 담당자에게 운영 절차를 인계했습니다.",
     cases: [
