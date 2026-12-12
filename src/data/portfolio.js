@@ -7,12 +7,12 @@ export const portfolio = {
   role: "Full-Stack Developer · Backend Focus",
   githubUsername: "ssangyoungyuwon-maker",
   blogUrl: "https://wonniedev.tistory.com/",
-  eyebrow: "도메인을 이해하고 안정적인 시스템을 만듭니다.",
-  headline: ["데이터의 흐름을 읽고,", "안정적인 로직을 설계합니다."],
+  eyebrow: "Full-Stack Developer · Backend Focus",
+  headline: ["데이터의 흐름을 이해하고,", "운영의 문제를 개선합니다."],
   introduction:
-    "화학 규제 데이터와 고객의 문제를 다뤄온 경험을 바탕으로, 화면부터 서버까지 비즈니스 흐름을 구현하고 Java·Spring 백엔드의 안정성에 집중하는 풀스택 개발자 서유원입니다.",
+    "Java와 Spring Boot를 중심으로 개발하는 풀스택 개발자 서유원입니다. 30만 건 이상의 물질·규제 데이터를 관리했고, IT 인프라 운영 현장에서 반복 업무를 자동화했습니다.",
   about:
-    "화학물질 규제 부서에서 3년간 30만 건 이상의 물질·규제 데이터를 관리하고, 고객 VOC를 개발팀과 함께 해결했습니다. 현상보다 원인을 구조적으로 파악하는 일에 매력을 느껴 개발자로 전환했으며, 현재 Java와 Spring Boot를 중심으로 데이터 정합성과 안정적인 운영을 고민하면서 제품의 전체 흐름을 이해하는 풀스택 개발자로 성장하고 있습니다.",
+    "화학물질 규제 업무를 맡은 3년 동안 고객이 겪은 오류의 재현 조건을 파악하고 개발팀과 함께 해결했습니다. 데이터가 처리되는 방식을 직접 설계하고 싶어 개발자로 전환했습니다. 지금은 ServiceNow 운영 경험을 쌓으며, 개인 프로젝트 TRI:READ를 기획부터 배포와 운영까지 맡고 있습니다.",
   availability:
     "도메인을 빠르게 이해하고, 기록과 소통으로 팀의 맥락을 이어가며 오래 함께 성장하는 개발자가 되고 싶습니다.",
   location: "Seoul, Korea",
@@ -64,6 +64,30 @@ export const portfolio = {
       ],
     },
   ],
+  work: {
+    title: "ServiceNow ITOM 인벤토리 자동화",
+    role: "이콜트리 · ServiceNow팀 · 프로젝트 참여(쉐도잉)",
+    summary:
+      "매일 장비 정보를 다시 수집하기 위해 엑셀로 대상을 분류하고 일정을 등록했습니다. 분류 기준과 예외 조건을 정의한 뒤 생성형 AI를 활용해 JavaScript로 이 작업을 자동화했습니다. 예상 결과와 실제 변경 내역을 대조하고, 후속 담당자에게 운영 절차를 인계했습니다.",
+    cases: [
+      {
+        title: "재수집 일정 자동화",
+        description:
+          "장비를 유형과 담당 팀별로 분류하고 중복을 제거했습니다. 수집 대상이 없는 일정은 제외하고, 남은 일정의 실행 순서를 자동으로 다시 구성했습니다.",
+      },
+      {
+        title: "운영 데이터 보호",
+        description:
+          "변경 전 미리보기와 실제 실행을 분리했습니다. 담당 팀을 추정한 값은 원본에 덮어쓰지 않고, 분류가 어려운 장비는 별도로 추려 검토했습니다.",
+      },
+      {
+        title: "수집 장애 분석과 복구 확인",
+        description:
+          "정상 장비와 수집에 실패한 장비의 로그를 비교해 초기 응답 지연을 확인했습니다. 인프라 담당 부서에 조치를 요청하고 재수집을 통해 정상화를 확인했습니다.",
+      },
+    ],
+    tools: ["ServiceNow Discovery", "CMDB", "JavaScript", "GlideRecord", "Linux", "Jira"],
+  },
   projects: [
     {
       name: "TRI:READ",
@@ -142,10 +166,11 @@ export const portfolio = {
   experiences: [
     {
       period: "2026.07 — 재직 중",
-      title: "ServiceNow 플랫폼 업무",
+      title: "IT 인프라 운영 및 자동화",
       organization: "이콜트리 · ServiceNow팀",
       description:
-        "ServiceNow 플랫폼 업무를 수행하며 기존 시스템의 구조와 데이터 흐름을 파악하고 있습니다.",
+        "ServiceNow 프로젝트에 쉐도잉으로 참여해 장비 정보 수집 장애를 분석하고 재수집 일정 관리를 자동화했습니다.",
+      workLink: "#work",
       type: "Experience",
     },
     {

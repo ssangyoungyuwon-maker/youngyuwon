@@ -20,23 +20,23 @@ function Hero() {
     <>
       <section
         id="top"
-        className={`${shell} grid min-h-[calc(100svh-5rem)] items-center gap-14 pt-14 pb-24 md:min-h-[calc(100svh-6rem)] md:pt-16 lg:grid-cols-[1.25fr_0.75fr] lg:gap-20`}
+        className={`${shell} grid min-h-[calc(100svh-5rem)] grid-cols-1 items-center gap-14 pt-14 pb-24 md:min-h-[calc(100svh-6rem)] md:pt-16 lg:grid-cols-[1.2fr_1fr] lg:gap-16 lg:pt-8`}
       >
         <Reveal className="relative z-10">
           <p className="mb-8 flex items-center text-xs font-semibold tracking-[0.14em] text-muted before:mr-3 before:h-px before:w-10 before:bg-accent before:content-['']">
             {portfolio.eyebrow}
           </p>
-          <h1 className="font-korean m-0 max-w-[820px] text-[clamp(2.8rem,7vw,6.5rem)] leading-[1.06] font-semibold tracking-[-0.08em] break-keep">
+          <h1 className="font-korean m-0 max-w-[820px] text-[clamp(2rem,10vw,4.75rem)] leading-[1.12] font-semibold tracking-[-0.07em] break-keep lg:text-[clamp(3rem,5.6vw,5rem)]">
             <span className="block">{portfolio.headline[0]}</span>
             <span className="block text-accent">{portfolio.headline[1]}</span>
           </h1>
-          <p className="font-korean mt-9 max-w-[620px] text-[15px] leading-8 text-muted break-keep md:text-[18px]">
+          <p className="font-korean mt-6 max-w-[620px] text-[15px] leading-8 text-muted break-keep md:text-[17px]">
             {portfolio.introduction}
           </p>
-          <div className="mt-10 flex flex-wrap items-center gap-5 md:gap-8">
+          <div className="mt-7 flex flex-wrap items-center gap-4 md:gap-8">
             <a
               href="#projects"
-              className="font-korean inline-flex min-h-14 items-center justify-center gap-8 rounded-full bg-ink px-6 text-sm font-semibold text-bg transition hover:-translate-y-1"
+              className="font-korean inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-ink px-4 text-sm font-semibold text-bg transition hover:-translate-y-1 md:gap-8 md:px-6"
             >
               프로젝트 보기 <Arrow down />
             </a>
@@ -61,7 +61,7 @@ function Hero() {
 
         <Reveal
           delay={120}
-          className="relative mx-auto grid min-h-[430px] w-full max-w-[520px] place-items-center md:min-h-[520px]"
+          className="relative mx-auto grid min-h-[430px] w-full max-w-[520px] grid-cols-1 place-items-center md:min-h-[520px]"
         >
           <div className="system-panel">
             <div className="flex h-12 items-center justify-between border-b border-white/10 px-4">
@@ -71,11 +71,11 @@ function Hero() {
                 <span className="size-2 rounded-full bg-[#00ca4e]" />
               </div>
               <span className="font-mono text-[9px] tracking-[0.14em] text-[#8d9b92]">
-                SYSTEM.FLOW
+                UNIV-US · k6
               </span>
               <span className="flex items-center gap-1.5 font-mono text-[9px] text-[#91c7a5]">
                 <i className="live-dot size-1.5 rounded-full bg-[#5bd188]" />
-                LIVE
+                TEST
               </span>
             </div>
 
@@ -99,7 +99,7 @@ function Hero() {
                   </strong>
                 </div>
                 <span className="rounded-full border border-[#5bd188]/30 bg-[#5bd188]/10 px-2 py-1 font-mono text-[8px] text-[#7ee3a3]">
-                  HEALTHY
+                  200 VU
                 </span>
               </div>
 
@@ -133,14 +133,14 @@ function Hero() {
               </div>
 
               <div className="response-chip">
-                <span className="font-mono text-[#7ee3a3]">201 CREATED</span>
-                <span className="text-[#77847c]">84 ms</span>
+                <span className="text-[#7ee3a3]">201 Created × 1</span>
+                <span className="text-[#f0a88f]">409 Conflict × 199</span>
               </div>
             </div>
 
-            <div className="flex h-10 items-center justify-between border-t border-white/10 px-4 font-mono text-[8px] text-[#66736b]">
-              <span>request_id: yu-won-01</span>
-              <span>no overbooking · 200 VU</span>
+            <div className="flex h-10 items-center justify-between border-t border-white/10 px-4 text-[11px] text-[#b6c6bc]">
+              <span>동일 좌석 · 동일 시간대</span>
+              <span>초과 예약 0건</span>
             </div>
           </div>
         </Reveal>
@@ -299,8 +299,8 @@ function Journey() {
             개발의 <em>맥락</em>으로.
           </h2>
           <p className="font-korean mt-8 max-w-[390px] text-sm leading-7 text-muted break-keep">
-            규제 데이터의 정확성을 책임지던 실무자에서, 데이터와 로직을 직접
-            설계하는 개발자로 전환하고 있습니다.
+            규제 데이터의 정확성을 검토하던 경험을 살려, 지금은 코드로 데이터를
+            바꾸기 전에 어떤 결과가 나올지 먼저 검증합니다.
           </p>
         </Reveal>
 
@@ -328,11 +328,59 @@ function Journey() {
                 <p className="font-korean mt-4 text-[13px] leading-6 text-muted break-keep">
                   {experience.description}
                 </p>
+                {experience.workLink && (
+                  <a href={experience.workLink} className="mt-3 inline-flex items-center gap-2 border-b border-line py-2 text-sm font-medium hover:border-accent">
+                    실무 사례 보기 <Arrow down />
+                  </a>
+                )}
               </div>
             </Reveal>
           ))}
         </div>
       </div>
+    </section>
+  );
+}
+
+function Work() {
+  const { work } = portfolio;
+
+  return (
+    <section id="work" className={`${shell} ${sectionPadding} border-t border-line`}>
+      <SectionHeading index="03">PROFESSIONAL EXPERIENCE</SectionHeading>
+      <div className="grid gap-8 lg:grid-cols-2 lg:gap-16">
+        <Reveal>
+          <p className="mb-5 text-xs font-semibold tracking-[0.12em] text-accent">
+            SERVICE OPS · AUTOMATION
+          </p>
+          <h2 className="font-korean text-[clamp(2rem,4.2vw,4rem)] leading-[1.22] font-semibold tracking-[-0.07em] break-keep">
+            재수집 일정 관리를
+            <br />
+            <em>자동화</em>했습니다.
+          </h2>
+        </Reveal>
+        <Reveal delay={80} className="self-end">
+          <h3 className="font-korean text-xl font-semibold tracking-[-0.04em]">{work.title}</h3>
+          <p className="mt-2 text-xs leading-6 text-muted">{work.role}</p>
+          <p className="font-korean mt-5 text-sm leading-7 break-keep">{work.summary}</p>
+        </Reveal>
+      </div>
+      <ol className="mt-12 grid divide-y divide-line border-y border-line md:mt-16 md:grid-cols-3 md:divide-x md:divide-y-0">
+        {work.cases.map((item, index) => (
+          <li key={item.title} className="py-7 md:px-6 md:py-9 md:first:pl-0 md:last:pr-0 lg:px-9">
+            <Reveal delay={index * 60}>
+              <span aria-hidden="true" className="text-xs text-accent">0{index + 1}</span>
+              <h3 className="font-korean mt-3 text-lg font-semibold tracking-[-0.04em] break-keep">{item.title}</h3>
+              <p className="font-korean mt-3 text-sm leading-7 text-muted break-keep">{item.description}</p>
+            </Reveal>
+          </li>
+        ))}
+      </ol>
+      <ul className="mt-6 flex flex-wrap gap-2 text-xs">
+        {work.tools.map((tool) => (
+          <li key={tool} className="rounded-full border border-line px-3 py-2">{tool}</li>
+        ))}
+      </ul>
     </section>
   );
 }
@@ -438,7 +486,7 @@ function Projects() {
       className={`${sectionPadding} bg-surface text-ink transition-colors duration-300 dark:bg-deep dark:text-[#f5f1e7]`}
     >
       <div className={shell}>
-        <SectionHeading index="03" light>
+        <SectionHeading index="04" light>
           SELECTED PROJECTS
         </SectionHeading>
         <Reveal className="mb-16 flex flex-col justify-between gap-6 md:flex-row md:items-end">
@@ -491,7 +539,7 @@ function Projects() {
 function Contact() {
   return (
     <section id="contact" className={`${shell} ${sectionPadding}`}>
-      <SectionHeading index="04">GET IN TOUCH</SectionHeading>
+      <SectionHeading index="05">GET IN TOUCH</SectionHeading>
       <div className="grid gap-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-28">
         <Reveal>
           <p className="font-korean mb-6 text-sm text-muted">
@@ -581,6 +629,7 @@ export default function App() {
         <Hero />
         <About />
         <Journey />
+        <Work />
         <Projects />
         <Contact />
       </main>

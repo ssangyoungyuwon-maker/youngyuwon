@@ -28,7 +28,7 @@ export default function Header({ name, dark, onThemeToggle }) {
         aria-label="주요 메뉴"
         className="hidden items-center gap-8 text-[13px] font-medium md:flex"
       >
-        {["About", "Journey", "Projects", "Contact"].map((item) => (
+        {["About", "Journey", "Work", "Projects", "Contact"].map((item) => (
           <a
             key={item}
             href={`#${item.toLowerCase()}`}
